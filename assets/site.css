@@ -206,3 +206,10 @@ h1,h2,h3{font-weight:700;letter-spacing:-.015em}
 @media(prefers-reduced-motion:reduce){.pg-f,.pg-f i,.pg-s b{animation:none!important}}
 .legal a{overflow-wrap:anywhere}.legal p{overflow-wrap:anywhere}
 .pg-s:last-child b{font-size:20px}@media(max-width:820px){.pg-s:last-child b{font-size:16px}}
+
+/* v15 sticky progress + objections */
+.pg{position:sticky;top:0;z-index:35;max-width:none;margin:14px 0 8px;padding:12px max(18px,calc((100% - 780px)/2)) 10px;background:rgba(255,249,241,.94);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--bd)}
+.pg-t{left:calc(max(18px,(100% - 780px)/2) + (100% - 2*max(18px,(100% - 780px)/2))/6 + 12px);right:calc(max(18px,(100% - 780px)/2) + (100% - 2*max(18px,(100% - 780px)/2))/6 + 12px);top:27px}
+.obj{list-style:none;max-width:860px;margin:0 auto;display:grid;gap:10px}.obj li{background:#fff;border:2px solid var(--bd);border-radius:16px;padding:16px 20px 16px 58px;position:relative}.obj li::before{content:"✗";position:absolute;left:16px;top:15px;width:28px;height:28px;border-radius:50%;background:var(--blush);border:2px solid var(--tx);display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--ac)}.obj b{font:700 19px/1.25 "Source Serif 4",serif;display:block}.obj p{font-size:16px;color:#3D352E;margin-top:6px;line-height:1.5}.obj p::before{content:"✓ ";color:#2E8B57;font-weight:700}
+.offers a.of .btn{pointer-events:none}.offers+.lsec{margin-top:-20px}
+@media(max-width:820px){.pg{margin:8px 0 6px;padding:9px 6px 7px}.pg-t{left:calc(16.66% + 14px);right:calc(16.66% + 14px);top:21px}.pg-s span{font-size:10.5px;line-height:1.2}.obj li{padding:14px 14px 14px 50px}.obj li::before{left:12px}.obj b{font-size:17px}}
