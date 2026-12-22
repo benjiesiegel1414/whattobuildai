@@ -1,0 +1,100 @@
+basketball|Basketball|nba,hoops|🏀|basketball shoes|courts and leagues
+baseball|Baseball|mlb,softball,little league|⚾|bats and gloves|fields and leagues
+soccer|Soccer|futbol,youth soccer|⚽|cleats|fields and clubs
+tennis|Tennis|tennis lessons|🎾|rackets|courts and clubs
+swimming|Swimming|swim,pool,lap swimming|🏊|goggles and swim gear|pools and swim clubs
+yoga|Yoga|pilates,stretching,meditation|🧘|yoga mats|studios
+martial-arts|Martial arts|karate,jiu jitsu,bjj,boxing,mma,taekwondo|🥋|gloves and gear|gyms and dojos
+skiing|Skiing|ski,snowboarding,snowboard,snow|⛷️|skis and boards|ski resorts
+surfing|Surfing|surf,paddleboarding,paddle board|🏄|boards and wetsuits|surf spots and shops
+skateboarding|Skateboarding|skate,skateboard,longboard|🛹|boards|skate parks and shops
+climbing|Rock climbing|climbing,bouldering|🧗|climbing shoes and ropes|climbing gyms and crags
+kayaking|Kayaking|kayak,canoe,canoeing,rafting|🛶|kayaks and paddles|launch spots and outfitters
+boating|Boating|boat,boats,sailing,pontoon,jet ski|⛵|boats and boat gear|marinas and ramps
+horses|Horses|horse,horseback riding,equestrian,riding lessons|🐴|saddles and tack|stables and trainers
+birdwatching|Bird watching|birding,birds,bird feeders|🐦|binoculars and feeders|birding spots
+aquariums|Aquariums|fish tank,fish tanks,reef tank,aquarium|🐠|tanks and filters|fish stores
+reptiles|Reptiles|snakes,lizards,bearded dragon,gecko|🦎|tanks and heat lamps|reptile shops and vets
+chickens|Backyard chickens|chickens,chicken coop,homesteading,homestead|🐔|coops and feeders|feed stores and hatcheries
+beekeeping|Beekeeping|bees,honey|🐝|hives and suits|bee suppliers and clubs
+rv-life|RV life|rv,rving,camper,van life,vanlife,motorhome|🚐|RVs and RV gear|RV parks and dealers
+off-roading|Off-roading|jeep,4x4,atv,utv,side by side,overlanding|🚙|lift kits and tires|trails and off-road shops
+classic-cars|Classic cars|car restoration,hot rods,muscle cars|🏎️|parts and tools|car shows and restoration shops
+car-detailing|Car detailing|detailing,car wash,ceramic coating|🧽|polishers and coatings|detailers
+trucks|Trucks|pickup trucks,truck,diesel,towing|🛻|truck accessories|truck shops and dealers
+electric-vehicles|Electric vehicles|ev,evs,tesla,electric cars|⚡|chargers and EVs|charging stations
+aviation|Aviation|flying,pilot,planes,drones,drone|✈️|headsets and drones|flight schools and airfields
+trains|Model trains|trains,model railroad,railroad|🚂|train sets|hobby shops and train shows
+lego|LEGO|legos,bricks,building sets|🧱|sets|brick stores and conventions
+board-games|Board games|tabletop,card games,dungeons and dragons,dnd,chess,puzzles|🎲|games|game stores and game nights
+trading-cards|Trading cards|pokemon,pokemon cards,sports cards,baseball cards,magic the gathering,collecting|🃏|cards and sleeves|card shops and shows
+comics|Comics|comic books,anime,manga,cosplay|📚|comics and collectibles|comic shops and conventions
+coins|Coin collecting|coins,stamps,stamp collecting,metal detecting|🪙|coins and supplies|coin shops and shows
+antiques|Antiques|antiquing,thrifting,vintage,flea markets,estate sales|🏺|antiques|antique stores and flea markets
+sneakers|Sneakers|shoes,sneakerhead,streetwear|👟|sneakers|sneaker shops and releases
+watches|Watches|watch,watch collecting,rolex|⌚|watches|watch dealers and repair shops
+fashion|Fashion|clothes,style,outfits,thrift fashion|👗|clothing brands|boutiques
+jewelry|Jewelry making|jewelry,beading,beads|💍|tools and supplies|bead shops and craft fairs
+sewing|Sewing|sew,quilting,quilt,embroidery|🧵|sewing machines|fabric stores and classes
+painting|Painting|art,drawing,watercolor,acrylic,sketching|🎨|paints and brushes|art stores and classes
+pottery|Pottery|ceramics,clay|🏺|wheels and kilns|pottery studios
+candle-making|Candle making|candles,soap making,soap|🕯️|wax and supplies|craft fairs and suppliers
+scrapbooking|Scrapbooking|cricut,paper crafts,card making,crafts,crafting|✂️|cutting machines and paper|craft stores and classes
+3d-printing|3D printing|3d printer,3d printers|🖨️|printers and filament|maker spaces
+electronics|Electronics|arduino,raspberry pi,soldering,robotics|🔌|kits and tools|maker spaces and clubs
+computers|Computers|pc,pc building,laptops,tech|💻|parts and laptops|repair shops
+smart-home|Smart home|home automation,alexa,home assistant|🏠|smart devices|installers
+home-theater|Home theater|audio,speakers,vinyl,records,record collecting,hi-fi|🔊|speakers and receivers|audio shops and record stores
+movies|Movies|film,films,tv shows,tv,streaming,cinema|🎬|streaming services|theaters and film events
+books|Books|reading,book club,novels|📖|e-readers and book boxes|bookstores and book clubs
+writing|Writing|blogging,journaling,poetry,author|✍️|writing tools|writing groups and workshops
+podcasts|Podcasting|podcast,podcasts,youtube,content creation,streaming setup|🎙️|microphones|studios
+singing|Singing|choir,karaoke,voice lessons|🎤|microphones|voice teachers and karaoke nights
+piano|Piano|keyboard,keys|🎹|keyboards and pianos|teachers and piano stores
+drums|Drums|drumming,percussion|🥁|drum kits|teachers and drum shops
+djing|DJing|dj,music production,beats|🎧|controllers and speakers|venues and DJ schools
+dance|Dance|dancing,ballet,salsa,line dancing,zumba|💃|dance shoes|studios and classes
+theater|Theater|theatre,acting,musicals,broadway,improv|🎭|scripts and gear|theaters and classes
+wine|Wine|wineries,vineyards,wine tasting|🍷|wines and wine fridges|wineries and wine bars
+beer|Craft beer|beer,breweries,homebrewing,home brewing|🍺|brewing kits|breweries and taprooms
+cocktails|Cocktails|bartending,mixology,whiskey,bourbon,tequila|🍸|bar tools and bottles|cocktail bars and distilleries
+bbq|BBQ and smoking|barbecue,smoking meat,smoker,grilling,brisket|🍖|smokers and grills|BBQ joints and competitions
+pizza|Pizza making|pizza,pizza oven|🍕|pizza ovens|pizzerias
+vegan|Vegan cooking|vegan,vegetarian,plant based|🥗|kitchen tools|vegan restaurants
+meal-prep|Meal prep|healthy eating,nutrition,keto,diet,weight loss|🥡|containers and tools|meal prep services
+canning|Canning and preserving|canning,preserving,pickling,fermenting|🫙|jars and canners|farmers markets
+foraging|Foraging|mushrooms,mushroom hunting,wild food|🍄|field guides and tools|foraging spots and classes
+houseplants|Houseplants|plants,indoor plants,succulents,bonsai|🪴|pots and grow lights|plant shops
+lawn-care|Lawn care|lawn,landscaping,yard,mowing|🌿|mowers and tools|lawn services and garden centers
+pools|Pools and hot tubs|pool care,hot tub,swimming pool|🏖️|pool equipment|pool stores and installers
+interior-design|Interior design|home decor,decorating,furniture,organizing,organization|🛋️|furniture and decor|furniture stores and designers
+tiny-homes|Tiny homes|tiny house,cabins,off grid,off-grid living|🏡|kits and plans|builders and communities
+cleaning|Cleaning|house cleaning,decluttering,laundry|🧹|vacuums and cleaning tools|cleaning services
+weddings|Weddings|wedding,wedding planning,bride|💒|wedding decor|venues and vendors
+party-planning|Party planning|parties,events,event planning,birthdays|🎉|party supplies|venues and entertainers
+holidays|Holidays|christmas,halloween,christmas lights|🎄|decorations|local holiday events
+genealogy|Genealogy|family history,ancestry,family tree|🌳|DNA kits and tools|archives and societies
+history|History|military history,civil war,ww2,museums|🏛️|books and tours|museums and historic sites
+astronomy|Astronomy|stargazing,telescope,telescopes,space|🔭|telescopes|dark sky spots and clubs
+science|Science for kids|stem,experiments,science|🧪|kits|museums and camps
+languages|Learning languages|spanish,french,language learning,languages|🗣️|apps and courses|tutors and classes
+teaching|Teaching|teacher,teachers,classroom,tutoring|🍎|classroom supplies|tutors
+college|College|university,scholarships,student,studying|🎓|laptops and study tools|colleges and scholarships
+careers|Careers|jobs,job hunting,resume,interviews,remote work|💼|courses and tools|recruiters and job fairs
+small-business|Small business|entrepreneur,side hustle,business,freelancing,etsy|🏪|tools and software|local business resources
+budgeting|Budgeting|saving money,frugal,coupons,couponing,debt|💰|budgeting apps|credit unions
+crypto|Crypto|bitcoin,cryptocurrency,ethereum|🪙|wallets and exchanges|meetups
+retirement|Retirement|retiring,retirees,seniors|🌅|retirement tools|55+ communities
+volunteering|Volunteering|charity,nonprofit,church,faith|🤝|fundraising tools|local nonprofits
+mental-wellness|Mental wellness|self care,mindfulness,wellness,sleep|🌙|wellness tools|classes and retreats
+health-conditions|Living with a health condition|diabetes,arthritis,allergies,gluten free,celiac|❤️|helpful products|support groups and specialists
+caregiving|Caregiving|caregiver,elder care,aging parents|🫶|helpful products|care services
+military|Military and veterans|veterans,veteran,army,navy,air force,marines|🎖️|gear and benefits tools|veteran services
+first-responders|First responders|firefighter,police,ems,nurse,nursing|🚒|gear and study tools|training programs
+trucking|Trucking|truck driver,truckers,cdl|🚛|gear and apps|truck stops and schools
+farming|Farming|farm,ranch,ranching,cattle,tractors|🚜|equipment|suppliers and auctions
+rving-national-parks|National parks|parks,state parks,yellowstone|🏞️|park passes and gear|parks and lodges
+beach|Beach life|beach,beaches,shelling,coastal|🏝️|beach gear|beaches and rentals
+cruises|Cruises|cruise,cruising|🚢|cruise lines|ports and excursions
+disney|Theme parks|disney,disney world,universal,roller coasters|🎢|tickets and gear|parks and resorts
+magic|Magic tricks|magic,card tricks,juggling|🎩|trick sets and props|magic shops and clubs
