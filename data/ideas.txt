@@ -1,0 +1,330 @@
+# gardening|Gardening|garden,gardens,plants,vegetable garden,flowers,houseplants|🌱
+🗓️|Planting calendar by zip code|Type in a zip code and see exactly what to plant this month. People search for this every single spring.|2|A
+📍|Local nursery and garden center directory|Every nursery, garden center and plant sale in one city, with hours and what each one is known for.|2|F
+🧰|Garden tool comparison site|Honest side-by-side comparisons of pruners, hoses and raised beds so people can pick without reading 20 reviews.|2|C
+🪴|Houseplant care lookup|Search any houseplant and get light, water and repotting rules on one clean page.|2|A
+🐛|What's eating my plant? guide|Pick the plant and the symptom and get the likely pest or disease plus how to fix it.|2|A
+📐|Raised bed soil calculator|Enter the bed size and get how many bags of soil, compost and mulch to buy.|1|A
+🖨️|Printable garden planner|Seed-starting logs, layout grids and harvest trackers sold as instant downloads.|1|D
+🥕|Companion planting chart site|Which vegetables grow well together and which ones fight, as a simple searchable chart.|1|A
+🗞️|Weekly "what to do in the garden" email|One short email a week telling people in your region exactly what to do right now.|1|S
+🌻|Seed swap board for your area|A simple local board where gardeners list seeds and cuttings to trade.|3|F
+# motorcycles|Motorcycles|motorcycle,bikes,riding,harley,dirt bikes,motorbike|🏍️
+🗺️|Best motorcycle roads by state|A map and list of the best riding roads in each state, with length, curves and where to stop.|2|A
+📍|Local motorcycle shop and mechanic directory|Every dealer, independent mechanic and gear shop in one metro area, with what each one works on.|2|F
+🪖|Helmet and gear comparison site|Side-by-side helmets, jackets and gloves by price, safety rating and fit.|2|C
+🔧|Maintenance schedule lookup by bike|Pick the make, model and year and get the service intervals on one page.|3|A
+🏁|First bike finder quiz|A short quiz that recommends a starter bike based on height, budget and riding style.|2|C
+🗓️|Bike nights and rally calendar|Every bike night, charity ride and rally in your region on one calendar.|2|S
+💵|Used motorcycle price checker|Shows what a given bike has actually been listed for lately, so buyers know a fair price.|3|A
+📝|Motorcycle license test practice site|Free practice questions for each state's written test.|2|A
+🧳|Motorcycle trip packing list builder|Pick the trip length and weather and get a printable packing list.|1|C
+🗞️|Weekly ride-of-the-week email|One great route a week for riders in your state.|1|S
+# hockey|Hockey|ice hockey,nhl,youth hockey,beer league|🏒
+📍|Rinks and ice time directory|Every rink in your area with stick-and-puck times, public skate and drop-in hockey in one place.|2|F
+🏒|Stick and skate comparison site|Compare sticks, skates and helmets by price, flex and level of play.|2|C
+🧒|Youth hockey parent's guide|Plain-English answers for new hockey parents: gear list, costs, levels and what the season looks like.|1|C
+🍺|Adult league finder|A list of beer leagues by city and skill level, with how to sign up.|2|F
+📏|Hockey gear sizing calculator|Enter height, weight and shoe size and get stick length, skate size and pad sizes.|2|C
+🥅|At-home drills library|Simple shooting and stickhandling drills you can do in a driveway or garage, sorted by skill.|1|A
+🖨️|Printable stat sheets and practice plans|Game stat sheets and ready-made practice plans for volunteer coaches.|1|D
+🏕️|Hockey camps and clinics directory|Summer camps and clinics by state, age and price.|2|L
+🔁|Used gear swap board|A local board for families to sell or trade outgrown gear.|3|F
+🗞️|Local hockey scores and news email|A weekly roundup of high school and junior scores for one area.|1|S
+# baking|Baking|bake,bread,sourdough,cakes,cookies,pastry|🧁
+🍞|Sourdough starter helper|Tell it what your starter is doing and get exactly what to change, plus a feeding schedule.|2|A
+⚖️|Cups to grams converter for bakers|A fast converter for flour, sugar, butter and more that works on a phone in the kitchen.|1|A
+🔄|Baking substitution finder|Out of eggs or buttermilk? Search the ingredient and get swaps that actually work.|1|A
+🎂|Cake pricing calculator for home bakers|Enter ingredients, hours and size and get what to charge for a custom cake.|2|P
+📍|Local custom cake baker directory|Home and custom bakers in one city, with photos, specialties and how to order.|2|F
+🧰|Stand mixer and bakeware comparison site|Side-by-side mixers, pans and ovens for home bakers.|2|C
+📐|Pan size converter|Change a recipe from one pan size to another and get the new amounts and bake time.|2|A
+🖨️|Printable recipe cards and order forms|Pretty recipe cards plus order forms for people who sell from home.|1|D
+📜|Cottage food law guide by state|What you can legally sell from your home kitchen in each state, in plain English.|2|A
+🗞️|One-recipe-a-week email|One tested recipe every week with photos of each step.|1|S
+# fishing|Fishing|fish,bass fishing,fly fishing,angling,kayak fishing|🎣
+📍|Local fishing spots directory|Lakes, piers and bank spots in one area, with what bites there and where to park.|2|A
+🗓️|What's biting this month by state|A simple calendar of which fish are active each month in each state.|2|A
+🎣|Rod and reel comparison site|Side-by-side rods, reels and combos by budget and type of fishing.|2|C
+🪝|Lure picker|Pick the fish, water and weather and get which lures to tie on.|2|C
+📜|Fishing license and rules guide by state|License costs, size limits and seasons in plain English, one page per state.|2|A
+⛵|Charter and guide directory|Fishing charters and guides for one coast or lake, with prices and trip types.|2|E
+🪢|Fishing knots guide|Every common knot with clear step-by-step pictures and when to use it.|1|A
+🚤|Boat ramp finder|Public ramps by lake or county with fees, parking and conditions.|2|A
+🖨️|Printable fishing log|A catch log and trip planner sold as an instant download.|1|D
+🗞️|Local fishing report email|A weekly report on what's biting and where for one lake or region.|1|S
+# dogs|Dogs|dog,puppy,puppies,pets,dog training|🐶
+🧬|Dog breed finder quiz|A short quiz that matches people with breeds that fit their home, time and energy.|2|C
+📍|Dog-friendly places directory|Patios, parks, hotels and stores that welcome dogs in one city.|2|F
+🥣|Dog food comparison site|Compare popular dog foods by price per day, ingredients and recalls.|2|C
+🚫|Can my dog eat this? lookup|Search any food and get a clear yes, no or careful, with why.|1|A
+🎓|Puppy training plan by week|A week-by-week plan for the first 16 weeks, from potty training to leash walking.|1|D
+✂️|Local groomer, walker and sitter directory|Trusted groomers, walkers, sitters and trainers in one area.|2|E
+💵|Cost of owning a dog calculator|Pick the breed and size and see the real yearly cost.|2|C
+🏷️|Dog name finder|Thousands of names you can filter by style, letter and breed.|1|A
+🖨️|Printable puppy schedule and vet tracker|Feeding, potty and vaccine trackers as instant downloads.|1|D
+🗞️|Weekly dog tips email|One training tip and one product find each week.|1|S
+# golf|Golf|golfing,golf courses,disc golf|⛳
+📍|Public golf course directory|Every public course in one region with green fees, difficulty and tee time links.|2|F
+🏌️|Golf club comparison site|Side-by-side drivers, irons and putters by handicap and budget.|2|C
+📊|Handicap and score tracker|A simple free tool to log rounds and see your handicap trend.|3|P
+🧤|Beginner's guide to golf|Rules, etiquette, what to buy first and how to book a tee time, in plain English.|1|C
+🏖️|Golf trip planner|Ready-made weekend itineraries for popular golf destinations.|2|C
+🎯|Driving range and simulator finder|Ranges, simulators and practice greens by city, with prices and hours.|2|F
+📏|Club fitting calculator|Enter height and swing speed and get shaft length and flex.|2|C
+🖨️|Printable scorecards and practice plans|Custom scorecards and 30-minute practice plans as downloads.|1|D
+🏆|Local tournament and scramble calendar|Charity scrambles and open tournaments in your area on one page.|2|L
+🗞️|Weekly golf deal and tip email|One swing tip and the best gear deals each week.|1|C
+# cooking|Cooking|cook,recipes,meal prep,grilling,bbq,food|🍳
+🥘|What can I cook with what I have?|Tick off what's in your fridge and get dinners you can make tonight.|3|A
+🗓️|Weekly meal plan generator|Pick family size and budget and get a week of dinners plus the shopping list.|3|P
+🔥|Grill and smoker time and temp charts|Every cut of meat with temp, time and wood on one clean page.|1|C
+🔪|Kitchen gear comparison site|Side-by-side air fryers, knives and pans for home cooks.|2|C
+⏲️|Air fryer cooking time lookup|Search any food and get the time and temperature.|1|A
+💰|Budget dinner site|Dinners under a set cost per serving, with the price worked out.|1|A
+🔄|Recipe scaler and converter|Double or halve any recipe and convert cups, grams and ounces.|2|A
+🖨️|Printable meal planners and grocery lists|Weekly planners and pantry lists as instant downloads.|1|D
+📍|Local farmers market directory|Markets by day of the week with vendors and seasonal produce.|2|F
+🗞️|Five dinners a week email|Five easy dinners and one shopping list, every Sunday.|1|S
+# running|Running|run,jogging,marathon,5k,half marathon,trail running|🏃
+🏁|Local race calendar|Every 5K, 10K and marathon in one state, with dates, prices and sign-up links.|2|L
+⏱️|Pace and finish time calculator|Enter a pace or goal time and get splits for every mile.|1|A
+👟|Running shoe comparison site|Compare shoes by cushion, weight, price and foot type.|2|C
+📅|Couch to 5K plan builder|Pick a start date and days per week and get a printable plan.|2|D
+🗺️|Best running routes by city|Safe, scenic routes with distance, surface and where to park.|2|A
+🥤|Marathon fueling calculator|Enter weight and goal time and get how much to eat and drink per hour.|2|C
+🤝|Running club directory|Clubs and group runs by city, pace and day of the week.|2|F
+🖨️|Printable training logs|Mileage logs and race-day checklists as instant downloads.|1|D
+🩹|Runner's injury guide|Search where it hurts and get the likely cause and what usually helps.|1|A
+🗞️|Weekly running tip and race email|One tip plus upcoming local races each week.|1|S
+# camping|Camping|camp,rv,rving,overlanding,backpacking,outdoors|🏕️
+📍|Free and cheap campsite finder|Free and low-cost campsites by state with road conditions and cell signal notes.|3|A
+⛺|Tent and sleeping bag comparison site|Side-by-side tents, bags and pads by weight, warmth and price.|2|C
+🧳|Camping checklist builder|Pick the trip type and number of people and get a printable packing list.|1|C
+🍲|Camp meal planner|Easy camp meals by number of days, with a shopping list.|2|A
+🚐|RV park directory for one region|RV parks with hookups, prices, big-rig access and reviews.|2|F
+🔥|Fire ban and campfire rules by state|Current fire rules and where to check them, in plain English.|2|A
+👨‍👩‍👧|Family camping beginner's guide|Everything a first-time camping family needs to know and buy.|1|C
+🗺️|Weekend camping trips near big cities|Ready-made two-night trips within three hours of each major city.|2|A
+🖨️|Printable camping planners for kids|Scavenger hunts, journals and checklists as downloads.|1|D
+🗞️|Monthly campsite pick email|One great campsite a month for your region, with when to book.|1|S
+# cars|Cars|car,trucks,auto,classic cars,car detailing,jeep|🚗
+📍|Cars and coffee and car show calendar|Every meet and show in one metro area, updated weekly.|2|S
+🧽|Car detailing product comparison site|Side-by-side waxes, coatings and polishers with real results.|2|C
+🔧|Maintenance schedule lookup|Pick the make, model and year and get what's due at each mileage.|3|A
+💵|Total cost to own calculator|Compare two cars on payment, gas, insurance and repairs over five years.|2|C
+🛞|Tire size and fitment guide|Which tire and wheel sizes fit which cars, explained simply.|2|C
+🚘|Local detailer and mechanic directory|Trusted detailers, tint shops and mechanics in one city.|2|E
+🏎️|Classic car value tracker|Recent sale prices for popular classics so owners know what theirs is worth.|3|A
+📝|Used car inspection checklist|A printable checklist to bring when buying a used car.|1|D
+⚡|EV charger and range guide|Real-world range and home charger costs for each electric car.|2|C
+🗞️|Weekly local car events email|What's happening for car people in your area this weekend.|1|S
+# photography|Photography|photo,photos,camera,cameras,photographer|📷
+📍|Best photo spots by city|Scenic locations with the best time of day, parking and sample shots.|2|A
+📷|Camera and lens comparison site|Side-by-side cameras and lenses by budget and what you shoot.|2|C
+💵|Photography pricing calculator|Enter your costs and hours and get what to charge per session.|2|P
+🎓|Beginner's camera settings guide|Aperture, shutter and ISO explained with simple examples.|1|C
+🤳|Posing guide library|Poses for couples, families and seniors that photographers can pull up on a phone.|1|D
+📝|Contract and shot list templates|Ready-to-use contracts, model releases and wedding shot lists.|1|D
+🌅|Golden hour time lookup|Enter a city and date and get the best shooting times.|2|A
+🔎|Local photographer directory|Wedding, family and headshot photographers in one area with prices.|2|E
+🎨|Preset and editing guide site|Before and after edits with the exact settings used.|1|D
+🗞️|Weekly photo challenge email|One assignment a week to help people get better.|1|S
+# woodworking|Woodworking|wood,woodwork,carpentry,diy,furniture building|🪚
+📐|Board foot and cut list calculator|Enter your project pieces and get how much lumber to buy and how to cut it.|2|A
+🧰|Tool comparison site for home shops|Side-by-side table saws, sanders and drills by budget.|2|C
+📝|Beginner project plans|Simple plans for a bench, shelf or planter with photos of every step.|1|D
+🌲|Wood species guide|Hardness, cost, look and best uses for each common wood.|1|A
+📍|Local lumber yard and sawmill directory|Where to buy good lumber in one region, with what each yard stocks.|2|F
+💵|Pricing calculator for handmade pieces|Enter materials and hours and get what to charge.|2|P
+🧪|Stain and finish picker|Pick the wood and the look and get which finish to use and how.|2|C
+🏠|Small shop layout ideas|Garage and one-car shop layouts with tool lists.|1|C
+🛒|Craft fair and market calendar|Where woodworkers can sell in your state, with booth fees.|2|L
+🗞️|One project a week email|One weekend build each week with a cut list.|1|S
+# knitting|Knitting|knit,crochet,yarn,crocheting,sewing,quilting|🧶
+🧮|Yarn yardage calculator|Pick the project and size and get how much yarn to buy.|1|C
+🧶|Yarn comparison and substitute finder|Find a cheaper or in-stock yarn that works for a given pattern.|2|C
+📍|Local yarn shop directory|Yarn shops and stitch groups by city, with classes and hours.|2|F
+📝|Beginner pattern library|Easy first patterns with photos of each step.|1|D
+📏|Size and gauge converter|Convert needle sizes, hook sizes and gauge between systems.|1|A
+💵|Pricing calculator for handmade items|Enter yarn cost and hours and get a fair selling price.|2|P
+🎁|Quick gift project finder|Pick how much time you have and get projects you can finish by then.|1|C
+🧵|Stitch dictionary|Every common stitch with clear pictures and a short video link.|1|A
+🛒|Craft fair calendar by state|Where makers can sell, with dates and booth fees.|2|L
+🗞️|Free pattern of the week email|One free pattern every week.|1|S
+# travel|Travel|trips,vacation,travelling,traveling,road trips,cruises,disney|✈️
+🗺️|Three-day itineraries for one city|Ready-made weekend plans for a city you know well.|1|C
+🚗|Road trip stop finder|Pick a route and get the best food, views and breaks along it.|3|C
+👨‍👩‍👧|Traveling with kids guide|Kid-friendly hotels, flights tips and things to do by destination.|1|C
+💰|Trip cost calculator|Enter the destination and days and get a realistic budget.|2|C
+🧳|Packing list builder|Pick the weather and trip type and get a printable list.|1|C
+🏝️|Best time to visit lookup|Weather, crowds and prices by month for popular places.|2|A
+🎢|Theme park planning site|Ride wait tips, daily plans and where to stay for one park.|2|C
+🛂|Passport and visa rules guide|What you need to enter each country, in plain English.|2|A
+📍|Hidden gems in your home state|Small towns, diners and views locals love.|1|A
+🗞️|Cheap flight alerts email for one airport|The best fares out of your home airport each week.|2|M
+# fitness|Fitness|gym,workout,working out,lifting,weightlifting,crossfit,yoga|💪
+📅|Home workout plan builder|Pick the equipment you have and days per week and get a plan.|2|P
+🏋️|Home gym equipment comparison site|Side-by-side racks, dumbbells and treadmills by budget and space.|2|C
+🥗|Calorie and protein calculator|Enter height, weight and goal and get daily targets.|1|C
+📍|Local gym and class directory|Gyms, studios and trainers in one city with real prices.|2|E
+📈|Strength standards lookup|See how your lifts compare for your age and weight.|2|A
+🧘|15-minute routine library|Short routines for busy people, sorted by goal.|1|A
+🖨️|Printable workout logs|Lifting logs and habit trackers as instant downloads.|1|D
+🥤|Protein powder comparison site|Price per serving, ingredients and taste, side by side.|2|C
+👵|Fitness after 50 guide|Safe, simple routines and gear for older beginners.|1|C
+🗞️|Workout of the week email|One new routine every Monday.|1|S
+# cats|Cats|cat,kitten,kittens|🐱
+🚫|Is this plant safe for cats? lookup|Search any plant or food and get a clear answer.|1|A
+🥫|Cat food comparison site|Compare foods by price per day, ingredients and recalls.|2|C
+🧬|Cat breed finder quiz|Match people with breeds that fit their home and lifestyle.|2|C
+🏷️|Cat name finder|Thousands of names to filter by style and letter.|1|A
+🪵|Cat tree and litter box comparison site|Side-by-side reviews of the gear every cat owner buys.|2|C
+🐾|New kitten checklist|Everything to buy and do in the first month.|1|C
+💵|Cost of owning a cat calculator|See the real yearly cost by age and type.|2|C
+📍|Cat sitter and cat-friendly vet directory|Trusted sitters and vets in one city.|2|E
+😾|Cat behavior decoder|Search what your cat is doing and learn what it means.|1|A
+🗞️|Weekly cat tips email|One tip and one product find each week.|1|S
+# hunting|Hunting|hunt,deer hunting,duck hunting,bowhunting,archery|🦌
+📜|Season dates and rules by state|Season dates, bag limits and license costs in plain English.|2|A
+🏹|Bow and rifle scope comparison site|Side-by-side gear by budget and game.|2|C
+📍|Public hunting land finder|Public land by county with access points and rules.|3|A
+🧭|Beginner's guide to hunting|Hunter safety, first gear and how to get started.|1|C
+🥩|Wild game processing and recipes|How to process and cook venison, duck and more.|1|A
+🌙|Best days to hunt calendar|Moon phase and weather based forecasts by region.|2|A
+🏠|Guide and outfitter directory|Guided hunts by state, game and price.|2|E
+🧳|Hunt packing list builder|Pick the game and days and get a printable list.|1|C
+🖨️|Printable hunt logs and maps|Harvest logs and stand trackers as downloads.|1|D
+🗞️|Weekly regional hunting report email|What's moving and where in your region.|1|S
+# cycling|Cycling|bike riding,bicycle,bicycles,mountain biking,road cycling,biking|🚴
+🗺️|Best bike routes by city|Safe routes and trails with distance, hills and parking.|2|A
+🚲|Bike comparison site|Road, gravel and mountain bikes side by side by budget.|2|C
+📏|Bike size calculator|Enter height and inseam and get the right frame size.|1|C
+🔧|Fix-it guide for common repairs|Flat tires, chains and brakes with clear step-by-step photos.|1|C
+📍|Bike shop and group ride directory|Shops and weekly group rides in one area.|2|F
+🏁|Local ride and race calendar|Charity rides, gran fondos and races in your state.|2|L
+⚡|E-bike buyer's guide|Range, price and laws for electric bikes in plain English.|2|C
+🧒|Family bike trail guide|Flat, car-free trails that work for kids.|1|A
+🖨️|Printable training plans|Plans for a first 50 or 100 mile ride.|1|D
+🗞️|Weekly ride pick email|One great local route each week.|1|S
+# coffee|Coffee|espresso,cafes,coffee shops,tea|☕
+📍|Best coffee shops by city|Independent shops with wifi, seating and what to order.|2|F
+☕|Espresso machine and grinder comparison site|Side-by-side gear by budget and skill level.|2|C
+⚖️|Brew ratio calculator|Pick the method and cups and get coffee, water and time.|1|C
+📖|Brew guide library|Clear guides for pour over, French press, cold brew and more.|1|C
+🫘|Coffee bean finder|Find beans by taste, roast and price.|2|C
+🏠|Home coffee bar setup ideas|Setups by budget with a shopping list.|1|C
+📦|Coffee subscription comparison site|Compare subscriptions by price and style.|2|C
+💵|Cafe vs home cost calculator|See what a daily coffee habit costs and what you'd save.|1|C
+🖨️|Printable tasting journal|A coffee log and flavor wheel as a download.|1|D
+🗞️|Bean of the week email|One great roaster or bean every week.|1|S
+# parenting|Parenting|kids,baby,babies,toddler,mom,dad,family,homeschool|👶
+📍|Things to do with kids in your city|Indoor play, free events and rainy-day ideas, updated weekly.|2|F
+🍼|Baby gear comparison site|Strollers, car seats and monitors side by side.|2|C
+🗓️|Baby sleep and feeding schedule by age|Sample schedules month by month.|1|C
+🏷️|Baby name finder|Names to filter by style, meaning and popularity.|1|A
+🎂|Birthday party venue directory|Party places in one area with prices and ages.|2|E
+🧹|Chore chart and allowance generator|Pick ages and get a printable chart.|1|D
+🏫|Summer camp directory|Camps by city, age, price and dates.|2|L
+🥪|School lunch idea generator|Lunchbox ideas kids actually eat, with a shopping list.|1|A
+🖨️|Printable activity packs|Road trip games, coloring pages and learning sheets.|1|D
+🗞️|Weekend family events email|What to do with kids this weekend in your city.|1|S
+# gaming|Video games|video games,gaming,games,xbox,playstation,nintendo,pc gaming,minecraft|🎮
+🖥️|Gaming PC build picker|Pick a budget and get a full parts list that works together.|2|C
+🎧|Headset, mouse and keyboard comparison site|Side-by-side gear by price and game type.|2|C
+🗺️|Guides for one game you know well|Walkthroughs, maps and tips for a single popular game.|1|A
+🧮|Calculator or planner for one game|A damage, build or crafting tool for a game you play.|3|A
+👪|Parent's guide to kids' games|What each game is, its age rating and the settings to change.|1|A
+💵|Game deal tracker|The best current prices on popular games.|3|C
+🕹️|Retro game value lookup|What old games and consoles are selling for.|3|A
+📍|Local game store and tournament directory|Shops, arcades and events in one area.|2|F
+⌛|How long to finish lookup|How many hours each game takes, by play style.|2|A
+🗞️|Weekly new releases email|What's out this week and what's worth it.|1|C
+# hiking|Hiking|hike,hikes,trails,backpacking,national parks|🥾
+🗺️|Best hikes by city|Trails within an hour of one city with distance, climb and parking.|2|A
+🥾|Hiking boot and pack comparison site|Side-by-side gear by trip type and budget.|2|C
+👨‍👩‍👧|Kid-friendly and dog-friendly trail guide|Easy trails with shade, water and bathrooms.|1|A
+🧳|Day hike packing list builder|Pick the season and distance and get a printable list.|1|C
+🏞️|National park trip planner|Two and three day plans for each park.|2|C
+🌄|Sunrise and waterfall hike finder|Hikes sorted by what you want to see.|2|A
+⏱️|Hike time calculator|Enter distance and climb and get a realistic time.|1|A
+🎫|Trail permit and pass guide|Which hikes need permits and how to get them.|2|A
+🖨️|Printable hiking journal|A trail log and bucket list as a download.|1|D
+🗞️|Hike of the week email|One local trail each week with current conditions.|1|S
+# guitar|Guitar|music,guitars,piano,drums,ukulele,bass|🎸
+🎸|Beginner guitar comparison site|Side-by-side starter guitars and amps by budget.|2|C
+🎼|Chord chart lookup|Every chord with a clear diagram and easy version.|1|A
+🎵|Easy songs by chords you know|Tick the chords you can play and get songs you can play today.|3|A
+📅|30-day practice plan|A day-by-day plan for total beginners.|1|D
+🎚️|Pedal and amp settings guide|Settings to get close to famous tones.|1|C
+📍|Local teacher and music shop directory|Teachers, shops and open mics in one city.|2|E
+🎛️|Online tuner and metronome|Simple free tools that work on a phone.|2|A
+💵|Used guitar price checker|What popular models are selling for used.|3|A
+🖨️|Printable tab and practice sheets|Blank tab paper and practice logs.|1|D
+🗞️|Riff of the week email|One easy riff every week with tab.|1|S
+# stock-market|The stock market|stock market,stocks,investing,dividends,etfs,trading,day trading,finance,personal finance|📈
+📍|Stock market tool directory|Every useful investing tool and website in one searchable list, sorted by what it helps you do.|2|T
+🧮|Dividend income calculator|Enter what you invest each month and see your future dividend income year by year.|2|C
+⚖️|Fund comparison site|Put two funds side by side on fees, yield and long-term return.|3|S
+🧭|Beginner's guide to investing|How to open an account, what an index fund is and how to make a first investment, in plain English.|1|C
+🗓️|Earnings and dividend date calendar|When popular companies report earnings and pay dividends, on one clean calendar.|3|A
+📖|Investing terms explained simply|Every confusing term explained in two sentences with an example.|1|A
+💼|Brokerage account comparison site|Fees, features and sign-up bonuses for each broker, side by side.|2|C
+🎯|Retirement number calculator|Enter your spending and get how much you need saved to retire.|2|C
+🖨️|Printable budget and net worth trackers|Simple money trackers sold as instant downloads.|1|D
+🗞️|Weekly market recap email in plain English|What happened in the market this week and why it matters, in five minutes.|1|S
+# football|Football|nfl,college football,fantasy football,sports,watching football,soccer,basketball,baseball|🏈
+🍗|Game day recipe site|Wings, dips and slow cooker meals sorted by how many people are coming over.|1|A
+📋|Fantasy football draft helper|Cheat sheets and a simple draft board that updates as players get picked.|3|P
+📍|Local sports bar finder|Where to watch the game in one city, by team, TVs and food specials.|2|F
+🚙|Tailgate checklist builder|Pick the crowd size and weather and get a printable tailgate list.|1|C
+🧒|Youth football league directory|Flag and tackle leagues by city, age and cost, with sign-up dates.|2|L
+🏟️|Stadium travel guides|Where to park, eat and stay for each stadium, written for visiting fans.|2|C
+📖|Football rules explained simply|Every rule and penalty explained in two sentences for new fans.|1|A
+🖨️|Printable brackets and squares|Playoff brackets, party squares and pick sheets as instant downloads.|1|D
+🎁|Team gift idea finder|Gift ideas for fans of each team, sorted by budget.|2|C
+🗞️|Weekly game preview email|What to watch this weekend and why, in five minutes.|1|S
+# pickleball|Pickleball|tennis,padel,racquetball|🏓
+📍|Pickleball court finder for your city|Every public and private court in one area, with open play times and fees.|2|F
+🏓|Paddle comparison site|Side-by-side paddles by price, weight and skill level.|2|C
+📖|Rules and scoring explained simply|The kitchen, serving and scoring, explained for brand new players.|1|A
+🏆|Local tournament and league calendar|Tournaments, ladders and leagues in your state on one page.|2|L
+🎯|Drill library by skill level|Simple drills for dinks, serves and third shots, sorted by level.|1|A
+👟|Court shoe and gear guide|What to wear and buy first, with honest comparisons.|1|C
+🎓|Coach and clinic directory|Lessons and clinics by city, price and level.|2|E
+📊|Rating explainer and self-check quiz|A short quiz that tells players roughly what level they are.|2|C
+🖨️|Printable round robin charts|Ready-made brackets and score sheets for group play.|1|D
+🗞️|Weekly local pickleball email|Open play times, events and one tip each week.|1|S
+# home-improvement|Home improvement|diy,home repair,renovation,remodeling,home projects,painting,drywall,house|🔨
+🧮|Paint and drywall calculator|Enter the room size and get how much paint, mud and drywall to buy.|1|C
+💵|Project cost estimator|Pick the project and size and get a realistic price range for DIY and for hiring out.|2|E
+📍|Local contractor and handyman directory|Trusted pros in one area, sorted by the job they do.|2|E
+🧰|Power tool comparison site|Side-by-side drills, saws and sanders for homeowners.|2|C
+📖|How to fix it guides|Clear step-by-step fixes for leaky faucets, squeaky doors and wall holes.|1|A
+🗓️|Home maintenance calendar|What to check and service each month so nothing breaks.|1|D
+🎨|Paint color picker by room|Popular colors for each room with real photos.|2|C
+📜|Permit guide by city|Which projects need a permit where you live and how to get one.|2|A
+🖨️|Printable project planners|Budget sheets and renovation checklists as downloads.|1|D
+🗞️|One weekend project a week email|One doable project every week with a shopping list.|1|S
+# real-estate|Real estate|houses,home buying,rental property,landlord,airbnb,property|🏠
+🏘️|Neighborhood guide for your city|Honest write-ups of each neighborhood: schools, prices and what it's like to live there.|1|E
+🧮|Rent vs buy calculator|Enter the numbers and see which one comes out ahead over time.|2|C
+📊|Rental property return calculator|Enter price, rent and costs and get the monthly cash flow.|2|P
+🧭|First-time home buyer guide|Every step from pre-approval to closing, in plain English.|1|E
+📍|Local agent, lender and inspector directory|Trusted pros in one area, with what each one is best at.|2|E
+🛏️|Short-term rental rules by city|Where short-term rentals are allowed and what permits you need.|2|A
+📝|Landlord forms and checklists|Lease checklists, move-in forms and rent trackers as downloads.|1|D
+🏗️|New construction community list|Every new build community in one county with prices and builders.|2|E
+💰|Property tax and closing cost lookup|Typical taxes and closing costs by county.|2|A
+🗞️|Weekly local housing market email|New listings, price changes and what sold this week.|1|S
+# skincare|Skincare and beauty|skincare,beauty,makeup,hair,nails,skin care|🧴
+🔎|Ingredient checker|Paste an ingredient list and see what each one does in plain English.|3|C
+🧴|Routine builder quiz|Answer a few questions and get a simple morning and night routine.|2|C
+⚖️|Dupe finder|Find a cheaper product that's close to an expensive favorite.|2|C
+📖|Skincare basics guide|What to use, in what order, and what to skip.|1|C
+☀️|Sunscreen comparison site|Side-by-side sunscreens by skin type, finish and price.|2|C
+📍|Local salon and spa directory|Salons, estheticians and nail techs in one area with real prices.|2|E
+💇|Hair type guide|Find your hair type and what products work for it.|1|C
+🎁|Beauty gift finder|Gift ideas by budget and who it's for.|1|C
+🖨️|Printable routine trackers|Habit and product trackers as instant downloads.|1|D
+🗞️|One product find a week email|One honest product pick every week.|1|C
