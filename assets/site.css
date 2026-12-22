@@ -179,3 +179,10 @@ header .logo{display:flex;align-items:center;gap:9px}header .logo svg{flex:none}
 .disc{max-width:1124px;margin:0 auto 26px;background:#fff;border:2px solid var(--tx);border-radius:18px;padding:18px 22px;font-size:15.5px;line-height:1.5;color:#3D352E}.disc b{color:var(--tx);font-size:17px}
 @media(max-width:1180px){.disc{margin-left:18px;margin-right:18px}}
 @media(max-width:820px){.st{font-size:12px}.st b{width:32px;height:32px;font-size:15px}.sline{top:14px}.steps{padding:0 8px}}
+
+/* v12 topic icons */
+.fx i{position:absolute;z-index:3;font-style:normal;font-size:30px;line-height:1;opacity:0;animation:fxin .5s cubic-bezier(.3,1.6,.5,1) forwards,fxbob 2.6s ease-in-out .5s infinite}
+.fx .f0{left:calc(1% + 22px);bottom:352px}.fx .f1{left:calc(1% + 100px);bottom:378px;animation-delay:.12s,.62s;font-size:34px}.fx .f2{left:calc(1% + 172px);bottom:340px;animation-delay:.24s,.74s}.fx .f3{left:calc(1% + 4px);bottom:284px;animation-delay:.36s,.86s;font-size:26px}.fx .f4{left:calc(1% + 196px);bottom:268px;animation-delay:.48s,.98s;font-size:26px}
+@keyframes fxin{0%{opacity:0;transform:translateY(26px) scale(.3) rotate(-20deg)}100%{opacity:1;transform:none}}@keyframes fxbob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-9px) rotate(6deg)}}
+.scene[data-s=idea] .sp{display:none}
+@media(max-width:820px){.fx i{font-size:22px}.fx .f0{left:calc(1% + 4px);bottom:262px}.fx .f1{left:calc(1% + 62px);bottom:280px;font-size:25px}.fx .f2{left:calc(1% + 122px);bottom:258px}.fx .f3{left:2px;bottom:212px;font-size:20px}.fx .f4{left:calc(1% + 136px);bottom:204px;font-size:20px}}
