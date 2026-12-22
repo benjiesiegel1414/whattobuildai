@@ -77,7 +77,7 @@ def mock(k,t,em):
     elif k=='track': body='<div class="m-t"><div class="ch">'+''.join(f'<i style="height:{h}%"></i>' for h in (35,48,42,60,55,72,68,86))+'</div>'+''.join(f'<div class="tr">{bar(w)}<em>{v}</em></div>' for w,v in ((40,'$420'),(52,'$385'),(34,'$510')))+'</div>'
     elif k=='guide': body=f'<div class="m-2 gd"><div><div class="img">{em}</div>{bar(80)}{bar(95,"t")}{bar(88,"t")}{bar(92,"t")}{bar(60,"t")}</div><div class="toc"><small>In this guide</small>{bar(80,"t")}{bar(65,"t")}{bar(74,"t")}{bar(58,"t")}</div></div>'
     else: body='<div class="m-g">'+''.join(f'<div><b>{em}</b>{bar(70)}{bar(90,"t")}{bar(55,"t")}</div>' for _ in range(3))+'</div>'
-    return f'<div class="mk" aria-hidden="true"><div class="mk-b"><i></i><i></i><i></i><span>your-site.com</span></div><div class="mk-n"><b class="mk-t">{esc(t)}</b><span></span><span></span><em>Sign up</em></div><div class="mk-c">{body}</div></div><p class="mk-cap">A rough picture of how it could look</p>'
+    return f'<div class="mk" aria-hidden="true"><div class="mk-b"><i></i><i></i><i></i><span>your-site.com</span></div><div class="mk-n"><b class="mk-t">{esc(t)}</b><span></span><span></span><em>Sign up</em></div><div class="mk-c">{body}</div></div>'
 def idea_body(h,i,n,generic=False):
     hn,hl=(h['name'],h['low']) if h else ('','')
     crumb=f'<p class="crumb"><a href="/">Home</a> › <a href="/ideas/">Ideas</a> › <a id="g-hl" href="{"/ideas/"+h["slug"]+"/" if h else "/ideas/"}">{esc(hn)}</a></p>'
