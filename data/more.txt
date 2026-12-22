@@ -98,3 +98,33 @@ beach|Beach life|beach,beaches,shelling,coastal|🏝️|beach gear|beaches and r
 cruises|Cruises|cruise,cruising|🚢|cruise lines|ports and excursions
 disney|Theme parks|disney,disney world,universal,roller coasters|🎢|tickets and gear|parks and resorts
 magic|Magic tricks|magic,card tricks,juggling|🎩|trick sets and props|magic shops and clubs
+volleyball|Volleyball|beach volleyball|🏐|volleyball shoes and nets|courts and leagues
+bowling|Bowling|bowling league|🎳|bowling balls and shoes|bowling alleys and leagues
+darts-and-pool|Darts and pool|darts,billiards,pool table|🎯|cues and dartboards|bars and leagues
+wrestling|Wrestling|wwe,pro wrestling,youth wrestling|🤼|shoes and gear|clubs and tournaments
+gymnastics|Gymnastics|cheer,cheerleading,tumbling|🤸|mats and leotards|gyms and competitions
+track-and-field|Track and field|track,cross country,sprinting|🏅|spikes and gear|clubs and meets
+triathlon|Triathlon|ironman,triathlete|🏊|wetsuits and tri bikes|races and clubs
+lacrosse|Lacrosse|lax|🥍|sticks and pads|clubs and leagues
+rugby|Rugby|rugby union|🏉|boots and gear|clubs
+racing|Motorsports|nascar,f1,formula 1,racing,karting,go karts,drag racing|🏁|helmets and gear|tracks and race events
+snowmobiling|Snowmobiling|snowmobile,sleds|🛷|sleds and gear|trails and dealers
+scuba|Scuba diving|scuba,diving,snorkeling,freediving|🤿|masks and dive gear|dive shops and dive sites
+ice-skating|Ice skating|figure skating,skating,roller skating,rollerblading|⛸️|skates|rinks and lessons
+archery|Archery|bow,bows,crossbow|🏹|bows and arrows|ranges and clubs
+shooting-sports|Shooting sports|shooting range,trap shooting,skeet,clay shooting|🎯|ear protection and range gear|ranges and clubs
+gold-prospecting|Gold prospecting|gold panning,rockhounding,rocks,minerals,gems,crystals|⛏️|pans and tools|dig sites and clubs
+ghost-towns|Ghost towns and road trip stops|ghost towns,roadside attractions,route 66,urban exploring|🏚️|guidebooks and gear|stops and tours
+waterfalls|Waterfalls and swimming holes|waterfalls,swimming holes,hot springs|💦|water shoes and gear|waterfalls and swimming holes
+lighthouses|Lighthouses|lighthouse,covered bridges|🗼|guidebooks|lighthouses and tours
+haunted-places|Haunted places|ghosts,paranormal,ghost hunting,true crime|👻|ghost hunting gear|haunted places and tours
+tattoos|Tattoos|tattoo,piercings|🖋️|aftercare products|tattoo shops and artists
+barbering|Barbering and beards|barber,beard,beards,haircuts,shaving|💈|clippers and beard products|barbershops
+nails|Nail art|nail art,manicure,press on nails|💅|polishes and kits|nail salons
+perfume|Fragrance|perfume,cologne,fragrances|🌸|fragrances|fragrance shops
+baby-names|Pregnancy and new baby|pregnancy,pregnant,newborn,baby shower|🍼|baby gear|classes and services
+adoption-and-foster|Adoption and fostering|adoption,foster care,fostering|🏠|helpful resources|agencies and support groups
+grandparenting|Grandparenting|grandparents,grandkids,grandchildren|👵|gifts and gear|activities and events
+dating|Dating and relationships|dating,date night,date ideas,marriage|💘|date night boxes|date spots
+divorce-and-co-parenting|Co-parenting|coparenting,divorce,single parent,single mom,single dad|🤝|helpful tools|support services
+special-needs|Special needs parenting|autism,adhd,special needs|🧩|helpful tools and toys|therapists and programs
