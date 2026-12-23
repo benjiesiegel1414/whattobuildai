@@ -128,3 +128,43 @@ grandparenting|Grandparenting|grandparents,grandkids,grandchildren|👵|gifts an
 dating|Dating and relationships|dating,date night,date ideas,marriage|💘|date night boxes|date spots
 divorce-and-co-parenting|Co-parenting|coparenting,divorce,single parent,single mom,single dad|🤝|helpful tools|support services
 special-needs|Special needs parenting|autism,adhd,special needs|🧩|helpful tools and toys|therapists and programs
+motorhomes-and-campers|Truck campers and trailers|travel trailer,pop up camper,fifth wheel|🏕️|trailers and hitches|dealers and campgrounds
+paddle-sports|Stand up paddleboarding|sup,paddle boarding|🏄|paddleboards|launch spots and rentals
+ski-touring|Cross-country skiing|nordic skiing,snowshoeing|🎿|skis and snowshoes|trails and rental shops
+table-tennis|Table tennis|ping pong|🏓|paddles and tables|clubs
+badminton|Badminton|shuttlecock|🏸|rackets|clubs and courts
+cricket|Cricket|t20|🏏|bats and pads|clubs and grounds
+frisbee|Disc sports|ultimate frisbee,frisbee,disc golf courses|🥏|discs|courses and leagues
+ninja-and-obstacle|Obstacle course racing|spartan race,ninja warrior,tough mudder|🧗|shoes and training gear|races and gyms
+powerlifting|Powerlifting|bodybuilding,strongman,deadlift|🏋️|belts and barbells|gyms and meets
+walking|Walking|power walking,steps,rucking|🚶|walking shoes|walking trails and groups
+kids-sports|Youth sports|kids sports,travel ball,travel sports,sports parents|🏅|gear|leagues and camps
+esports|Esports|competitive gaming,twitch,fortnite,call of duty|🕹️|gaming chairs and monitors|tournaments and teams
+vr|Virtual reality|vr headset,oculus,meta quest|🥽|headsets and accessories|VR arcades
+retro-gaming|Retro gaming|retro games,arcade,pinball,emulation|👾|consoles and cabinets|arcades and game shops
+rc-cars|RC cars and planes|rc cars,rc planes,remote control|🚁|kits and batteries|tracks and hobby shops
+model-building|Model building|scale models,miniatures,warhammer,dioramas|✈️|kits and paints|hobby shops and clubs
+dolls-and-toys|Toy collecting|action figures,funko,hot wheels,barbie,toys|🧸|collectibles|toy shows and shops
+vinyl-records|Vinyl records|record store,turntable,turntables|💿|turntables and records|record stores and fairs
+concerts|Live music|concerts,festivals,music festivals|🎶|tickets and gear|venues and festivals
+country-music|Country music|line dance,nashville,bluegrass|🤠|instruments and boots|venues and festivals
+stand-up-comedy|Comedy|stand up,standup,open mic|😂|specials and tickets|comedy clubs and open mics
+magic-the-gathering|Tabletop role-playing|rpg,pathfinder,game master|🐉|dice and rulebooks|game stores and groups
+calligraphy|Calligraphy and lettering|hand lettering,bullet journal,stationery,planners|🖋️|pens and paper|workshops and stationery shops
+photography-drones|Drone photography|aerial photography,fpv|🚁|drones|flying spots and clubs
+videography|Video making|filmmaking,video editing,youtube channel|🎥|cameras and mics|studios and film groups
+graphic-design|Graphic design|canva,logos,design|🖌️|design tools|design communities
+web-and-apps|Building apps|coding,programming,no code,apps|📱|app builders|meetups and courses
+home-cooking-kids|Cooking with kids|kids cooking,family recipes|🧑‍🍳|kids kitchen tools|kids cooking classes
+tea|Tea|matcha,loose leaf|🍵|teas and teaware|tea shops
+hot-sauce|Hot sauce and spicy food|hot sauce,chili,peppers,salsa|🌶️|sauces and seeds|shops and festivals
+cheese-and-charcuterie|Cheese and charcuterie|charcuterie,cheese boards|🧀|boards and knives|cheese shops
+ice-cream|Ice cream and desserts|ice cream,gelato,donuts,candy|🍦|ice cream makers|ice cream shops
+farmers-markets|Farmers markets|local food,csa,farm stands|🥬|market gear|farmers markets
+restaurants|Eating out|restaurants,foodie,food trucks,brunch|🍽️|dining guides|restaurants and food trucks
+thrifting-and-reselling|Reselling|ebay,poshmark,flipping,garage sales,yard sales|🏷️|shipping supplies|thrift stores and sales
+couponing-deals|Deal hunting|deals,black friday,costco,cash back|🛒|cash back tools|stores and sales
+home-security|Home safety|home security,cameras,emergency prep,prepping|🔒|cameras and alarms|installers
+solar|Solar and home energy|solar panels,energy savings,generators|☀️|panels and batteries|installers
+minimalism|Minimalism|simple living,capsule wardrobe|🧺|organizing products|donation centers
+pets-small|Small pets|hamster,guinea pig,rabbits,rabbit,ferret|🐹|cages and food|pet stores and vets
