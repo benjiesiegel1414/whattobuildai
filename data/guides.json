@@ -1,0 +1,92 @@
+{
+ "fishing": {
+  "who": "fishing lovers",
+  "intro": "Fishing runs on local knowledge. Where to park, what is biting this month, which ramp is open, what the size limit is. Most of that lives in old forum threads and in people's heads, which is exactly why a simple, well-kept website can be useful here.",
+  "why": "Almost every fishing question is tied to a place and a season, so one person who knows one lake or one stretch of coast can build something a national site never will. The facts also change slowly. A boat ramp or a license rule you write up this year is still mostly right next year.",
+  "start": ["Fishing knots guide", "It needs no local research and no data that goes out of date. You pick the knots, describe the steps clearly and you have a finished site. It is a good first build for learning how the process works."],
+  "hard": ["Charter and guide directory", "You have to find every charter in your area, check prices and trip types, and keep them current. It is worth doing, but do it second, once you have built something smaller."],
+  "search": ["boat ramps on (your lake)", "what's biting in (your state) in October", "(your state) fishing license cost"],
+  "mistake": "Trying to cover the whole country on day one. A site about one lake, one county or one coast that is complete beats a national site that is thin everywhere."
+ },
+ "gardening": {
+  "who": "gardeners",
+  "intro": "Gardening advice depends on where you live. The right week to plant tomatoes in Georgia is the wrong week in Michigan. That is why gardeners keep searching for answers that fit their own zone, and why narrow, specific sites do well here.",
+  "why": "Gardeners come back every season with the same questions, so a useful page gets visited again and again. The topic also splits naturally into small pieces: one plant, one pest, one zone, one month. Each piece can be its own page.",
+  "start": ["Raised bed soil calculator", "It is one page with one job: type in the size of the bed, get how much soil to buy. There is no research to keep up with, and it is the kind of tool people look for every spring."],
+  "hard": ["Seed swap board for your area", "A swap board only works when enough local people use it, so you have to find the first members yourself. Build an audience with a simpler site first."],
+  "search": ["when to plant tomatoes zone 7", "how much soil for a 4x8 raised bed", "what is eating my hosta leaves"],
+  "mistake": "Writing general advice like \"water regularly\". Gardeners want the answer for their zone and their plant. Pick a region or a plant type and be exact."
+ },
+ "golf": {
+  "who": "golfers",
+  "intro": "Golfers plan a lot. Where to play this weekend, what a round costs, which range has a simulator when it rains, which clubs suit a beginner. Much of that information is scattered across course websites that are hard to compare.",
+  "why": "Golf is local and it costs money each time you play, so people compare before they book. A site that puts every public course or range in one area on one page, with prices and hours, saves them real time.",
+  "start": ["Beginner's guide to golf", "You already know the answers. What to wear, how tee times work, what to bring, basic etiquette. It is writing, not data collection, so you can finish it quickly."],
+  "hard": ["Handicap and score tracker", "It has to save each person's rounds and do the math correctly, which makes it a bigger build than a guide or a directory. Leave it for later."],
+  "search": ["public golf courses near (your city)", "driving range with simulator (your city)", "what clubs does a beginner need"],
+  "mistake": "Copying green fees once and never checking them again. Prices change every season. Put a \"last checked\" date on each listing and update it."
+ },
+ "dogs": {
+  "who": "dog lovers",
+  "intro": "Dog owners look things up constantly. Can my dog eat this, which food is better, where can I take him this weekend, who is a good groomer nearby. They want a quick, trustworthy answer, and they ask again with every new puppy.",
+  "why": "There are two kinds of dog questions and both suit a small site. One is quick lookups that never change much, like foods and names. The other is local, like dog-friendly patios and groomers, where a person who lives in the area has the advantage.",
+  "start": ["Dog name finder", "It is simple and fun, there is nothing to keep up to date, and it teaches you the whole build process on a low-risk project. The can-my-dog-eat-this lookup is a close second, but its answers need careful checking."],
+  "hard": ["Local groomer, walker and sitter directory", "You need to gather every business in your area and check the details. It also takes time before local owners trust a new directory."],
+  "search": ["can dogs eat grapes", "dog friendly restaurants in (your city)", "how much does a dog cost per year"],
+  "mistake": "Publishing health or food safety answers without checking them against a veterinary source. On a pet site a wrong answer can hurt an animal, so link to where each answer came from."
+ },
+ "pickleball": {
+  "who": "pickleball players",
+  "intro": "Pickleball has grown faster than the information about it. New courts open, leagues form, and players still find out about them from a group chat. If you play, you probably already know things about your local scene that are not written down anywhere.",
+  "why": "The game is local and social. People need to know where the courts are, when open play runs and who to play with. A lot of players are also new, so plain explanations of rules, scoring and gear get read.",
+  "start": ["Rules and scoring explained simply", "Every new player searches for this. You can write it from what you already know, and it does not need updating often."],
+  "hard": ["Coach and clinic directory", "You have to find the coaches, confirm they are still teaching and keep prices current. It works better once you already run a court finder for the same city."],
+  "search": ["pickleball courts near (your city)", "how does pickleball scoring work", "pickleball leagues in (your city)"],
+  "mistake": "Listing courts without the details players care about: how many courts, whether there are lights, fees and when open play happens. We built a full example of this kind of site that you can click through."
+ },
+ "camping": {
+  "who": "campers",
+  "intro": "Planning a camping trip means answering a lot of small questions. Where can we go this weekend, is there a fire ban, what do we pack, what do we feed the kids. People search for each one separately, usually a few days before they leave.",
+  "why": "Camping questions repeat every season and every trip. Many of them are also regional. Someone who camps in one state every year knows the good sites near the city and the local rules better than a national travel site does.",
+  "start": ["Camping checklist builder", "A checklist is something you can write from your own gear bin. It is one useful page, and campers print it or save it and come back before each trip."],
+  "hard": ["Free and cheap campsite finder", "It needs a lot of accurate location data, and free sites open and close. It is a strong idea, but start with one region and plan on regular updates."],
+  "search": ["weekend camping near (your city)", "is there a fire ban in (your state)", "family camping checklist"],
+  "mistake": "Posting fire ban or rule information without a date and a link to the official source. Rules can change within a week in dry weather."
+ },
+ "baking": {
+  "who": "bakers",
+  "intro": "Bakers need exact answers in the middle of a recipe. How many grams is a cup of flour, what can I use instead of buttermilk, will this fit in a 9-inch pan. They want the number quickly and then they go back to the bowl.",
+  "why": "Baking is measurement, so small tools that do one conversion well get used over and over. There is also a second group worth serving: home bakers who sell, who need help with pricing and with their state's cottage food rules.",
+  "start": ["Cups to grams converter for bakers", "It is one page that does one thing, the numbers do not change, and it is something bakers look up every week."],
+  "hard": ["Local custom cake baker directory", "You have to find home bakers in your area one by one, and many only take orders through social media. It takes patience to fill."],
+  "search": ["1 cup flour in grams", "substitute for buttermilk in baking", "how much to charge for a custom cake"],
+  "mistake": "Using one conversion number for every ingredient. A cup of flour and a cup of sugar do not weigh the same, and bakers will notice right away."
+ },
+ "woodworking": {
+  "who": "woodworkers",
+  "intro": "Woodworkers do math before they cut and research before they buy. How many board feet do I need, which finish goes on this wood, where can I get lumber that is not from a big box store. Good answers are surprisingly hard to find in one place.",
+  "why": "The hobby has clear, repeatable calculations and a lot of buying decisions, and both make useful pages. It also has a local side, since small lumber yards and sawmills rarely have good websites of their own.",
+  "start": ["Wood species guide", "You can write a clear page for each common wood from what you know and can verify: hardness, how it works, what it is good for. Nothing in it goes out of date."],
+  "hard": ["Local lumber yard and sawmill directory", "Many small mills have no website and odd hours, so you have to call or visit to get details right. It is valuable for exactly that reason."],
+  "search": ["board foot calculator", "lumber yards near (your city)", "best finish for a walnut table"],
+  "mistake": "Publishing project plans or cut lists you have not built yourself. One wrong measurement and people lose wood and stop trusting the site."
+ },
+ "motorcycles": {
+  "who": "riders",
+  "intro": "Riders plan rides, look after their own bikes and argue about gear. They look for good roads, a shop they can trust, the service schedule for their model and what to buy first. Much of it is spread across forums and hard to search.",
+  "why": "Riding is regional and seasonal, so local knowledge matters: the good roads, the bike nights, the mechanic who works on older models. New riders also arrive every spring with the same beginner questions.",
+  "start": ["Motorcycle trip packing list builder", "You can write it from your own trips. It is one useful page that riders return to before every tour."],
+  "hard": ["Used motorcycle price checker", "It depends on a steady supply of real price data, which is hard to get and keep current. Do not start here."],
+  "search": ["best motorcycle roads in (your state)", "motorcycle permit test practice (your state)", "bike nights near (your city)"],
+  "mistake": "Describing roads you have not ridden. Riders can tell, and a bad recommendation on a road with gravel or heavy traffic is a safety problem."
+ },
+ "cars": {
+  "who": "car enthusiasts",
+  "intro": "Car people want to know where the next show is, what a car will really cost to own, which products work and who is a good local detailer. The events side especially lives in social media posts that disappear after a week.",
+  "why": "Local car events are poorly listed almost everywhere, so a clean calendar for one metro area fills a real gap. On the practical side, owners look up costs, maintenance and fitment before spending money.",
+  "start": ["Used car inspection checklist", "It is a single printable checklist you can write from experience. It is useful to anyone about to buy a used car, and it does not change."],
+  "hard": ["Classic car value tracker", "It needs a lot of sale data, collected carefully and updated often. That is a big job for a first site."],
+  "search": ["cars and coffee near (your city)", "used car inspection checklist", "cost to own a (model) per year"],
+  "mistake": "Letting an events calendar go stale. One month of old dates and people stop checking. Only start a calendar if you will update it weekly."
+ }
+}
