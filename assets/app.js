@@ -1,3 +1,4 @@
+if(/not here/i.test(document.title)&&location.pathname.length>1&&/\/$/.test(location.pathname)&&location.pathname.indexOf('/breakdown/')!==0)location.replace(location.pathname.replace(/\/+$/,'')+location.search);
 if(/not here/i.test(document.title)&&location.pathname.indexOf('/breakdown/')===0&&location.pathname!=='/breakdown/')location.replace('/breakdown/');
 (function(){
 var W=window.WTB||{},$=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
