@@ -421,3 +421,8 @@ h1,h2,h3{font-weight:700;letter-spacing:-.015em}
 .gex{background:var(--sage);border-radius:12px;padding:10px 14px;display:inline-block}
 .sites.big a{font-size:17px;padding:10px 16px}
 @media(max-width:800px){.prg,.g2{grid-template-columns:1fr}.proof h2{font-size:26px}}
+
+header .btn.hx{margin:0 -12px 0 0;white-space:nowrap}
+@media(max-width:820px){header .btn.hx{margin:0 0 0 auto;font-size:13.5px;padding:8px 11px}header .btn.hx+.btn{margin-left:0;white-space:nowrap}header{gap:8px}}
+@media(max-width:480px){header .logo span{font-size:17px}header .btn.hx,header .btn.hx+.btn{font-size:12.5px;padding:8px 9px}}
+@media(max-width:480px){header{padding:12px 12px}header .logo span{font-size:16px}header .btn.hx{font-size:0;padding:8px 9px}header .btn.hx:after{content:"Example";font-size:12.5px}header .btn.hx+.btn{font-size:12.5px;padding:8px 9px}}
